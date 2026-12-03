@@ -1,6 +1,7 @@
 pub mod handle;
 pub mod strings;
 pub mod time;
+pub mod path;
 
 pub use handle::SafeHandle;
 
